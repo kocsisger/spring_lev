@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="hu.inf.unideb.levspringdatafx2.frontend.MainPageController">
+   <children>
+      <Button layoutX="228.0" layoutY="59.0" mnemonicParsing="false" onAction="#handleStartButton" prefHeight="74.0" prefWidth="142.0" text="Start">
+         <font>
+            <Font size="34.0" />
+         </font>
+      </Button>
+      <Button layoutX="228.0" layoutY="163.0" mnemonicParsing="false" onAction="#handleStopButton" prefHeight="75.0" prefWidth="143.0" text="Stop">
+         <font>
+            <Font size="34.0" />
+         </font>
+      </Button>
+      <Button layoutX="228.0" layoutY="265.0" mnemonicParsing="false" onAction="#handlePrintButton" prefHeight="75.0" prefWidth="143.0" text="Print">
+         <font>
+            <Font size="34.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
